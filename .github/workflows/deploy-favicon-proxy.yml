@@ -31,7 +31,7 @@ jobs:
         with:
           node-version: "24"
 
-      - run: pnpm install --ignore-workspace --ignore-scripts
+      - run: pnpm install --ignore-scripts
       - run: pnpm run check
       - run: pnpm run deploy
         env:
