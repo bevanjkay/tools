@@ -22,7 +22,7 @@ proxied files.
 
 ```bash
 cd cloudflare/favicon-proxy
-pnpm install --ignore-workspace --ignore-scripts
+pnpm install --ignore-scripts
 ```
 
 `--ignore-scripts` skips the esbuild and workerd post-install steps, which

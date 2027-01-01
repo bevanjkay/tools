@@ -31,7 +31,7 @@ jobs:
       - run: pnpm test
       - run: pnpm build
 
-      - run: pnpm install --ignore-workspace --ignore-scripts
+      - run: pnpm install --ignore-scripts
         working-directory: cloudflare/favicon-proxy
       - run: pnpm run check
         working-directory: cloudflare/favicon-proxy

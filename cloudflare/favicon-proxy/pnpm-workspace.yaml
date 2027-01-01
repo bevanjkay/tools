@@ -1,0 +1,6 @@
+minimumReleaseAgeExcludePrune: true
+trustPolicy: no-downgrade
+
+# miniflare pins ws 8.23.1, which has high-severity advisories fixed in 8.23.4.
+overrides:
+  ws@8: ^8.23.4
